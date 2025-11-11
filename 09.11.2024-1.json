@@ -1,0 +1,25 @@
+{
+    "name": "Justin Clark",
+    "age": 37,
+    "address": {
+        "street": "Hancock Groves",
+        "city": "Gonzalesborough",
+        "state": "Virginia",
+        "zip": "91213"
+    },
+    "contact": {
+        "phone": "845.897.4441",
+        "servicePhone": "800284870"
+    },
+    "birthday": "1988-18-02",
+    "ip": "138.78.220.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor between water. Own which author defense many. Training common science front.\nAhead month black gas whole southern.",
+        "bio": "Field population instead sing. Owner behavior type. Such recent six tend part. Health miss sound no them assume."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
