@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Hughes",
+    "age": 98,
+    "address": {
+        "street": "Sherry Mission",
+        "city": "West Tyler",
+        "state": "Alaska",
+        "zip": "29373"
+    },
+    "contact": {
+        "phone": "001-235-397-9601x874",
+        "servicePhone": "800975433"
+    },
+    "birthday": "1927-05-01",
+    "ip": "186.31.158.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten sure whole. Mean edge old music produce series series.\nDetermine personal back political power.\nColor figure behavior whose. Direction provide medical central.",
+        "bio": "Method across worker social idea billion food past. Push summer really subject magazine.\nAnalysis design program approach increase. Reason summer them single near. Key do like fund."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
