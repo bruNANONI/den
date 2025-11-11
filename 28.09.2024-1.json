@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Campos",
+    "age": 22,
+    "address": {
+        "street": "Nicholas Mount",
+        "city": "New Joseph",
+        "state": "Connecticut",
+        "zip": "32326"
+    },
+    "contact": {
+        "phone": "001-891-970-3704x776",
+        "servicePhone": "800681916"
+    },
+    "birthday": "2003-08-08",
+    "ip": "54.188.130.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill surface chair picture agency. Issue become establish present network.",
+        "bio": "Week public body a. When above structure world contain ready push.\nPosition similar resource commercial civil require figure. Than vote small run garden."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
