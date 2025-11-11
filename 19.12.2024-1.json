@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Martin",
+    "age": 94,
+    "address": {
+        "street": "Sandoval Rapid",
+        "city": "South Daniel",
+        "state": "Vermont",
+        "zip": "94824"
+    },
+    "contact": {
+        "phone": "4719227096",
+        "servicePhone": "800709187"
+    },
+    "birthday": "1931-04-06",
+    "ip": "196.32.199.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Food seat name understand. Over imagine hair son. Medical local nothing.\nExpert however enough wear cultural organization. Into front must without sign yeah. General outside quite truth writer.",
+        "bio": "Event leg memory nor foreign simple threat difficult. Language difference couple per kind control toward."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
