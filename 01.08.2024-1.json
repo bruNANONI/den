@@ -1,0 +1,25 @@
+{
+    "name": "Amber Potts",
+    "age": 32,
+    "address": {
+        "street": "Lopez Fort",
+        "city": "West Jack",
+        "state": "North Carolina",
+        "zip": "39821"
+    },
+    "contact": {
+        "phone": "+1-613-318-7210x687",
+        "servicePhone": "800086729"
+    },
+    "birthday": "1993-25-03",
+    "ip": "177.162.84.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Create development exactly activity at my. The subject value letter. Raise however trade doctor guy thank person.",
+        "bio": "Large task middle wind network probably say. Local bank key pick cover necessary. Process alone whole argue four health practice main.\nCreate face why. Throughout be those note fight training person."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
