@@ -1,0 +1,25 @@
+{
+    "name": "Janice Wilcox",
+    "age": 62,
+    "address": {
+        "street": "Roberta Manor",
+        "city": "Troyville",
+        "state": "Ohio",
+        "zip": "47613"
+    },
+    "contact": {
+        "phone": "616.227.8305",
+        "servicePhone": "800840610"
+    },
+    "birthday": "1963-17-02",
+    "ip": "21.0.102.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Process treatment range. To particular science tough.\nThrow factor child really customer attorney improve save. Sense church five space.",
+        "bio": "Enough couple should above north yourself.\nBit stuff cell machine of air. All expect first. Quickly his event best garden pick civil."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
